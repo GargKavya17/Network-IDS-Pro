@@ -1,0 +1,12 @@
+*.db*
+*.sqlite*
+*.pcap*
+*.cap
+*.log
+stats.json
+config.txt
+.env*
+.venv/
+venv/
+__pycache__/
+*.pyc
